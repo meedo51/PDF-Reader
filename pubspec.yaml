@@ -1,0 +1,86 @@
+name: pdf_studio
+description: A premium PDF Reader & Annotation Studio with beautiful UI and offline-first architecture.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  equatable: ^2.0.5
+  
+  # State Management
+  riverpod: ^2.4.0
+  flutter_riverpod: ^2.4.0
+  
+  # PDF Rendering
+  syncfusion_flutter_pdfviewer: ^24.2.9
+  
+  # Storage
+  sqflite: ^2.3.0
+  shared_preferences: ^2.2.0
+  path_provider: ^2.1.0
+  
+  # File Handling
+  file_picker: ^6.1.1
+  
+  # Annotations & Rich Text
+  flutter_quill: ^9.3.0
+  
+  # Sharing & Printing
+  share_plus: ^7.2.0
+  printing: ^5.11.0
+  
+  # Permissions
+  permission_handler: ^11.0.0
+  
+  # UI Components
+  google_fonts: ^6.1.0
+  shimmer: ^3.0.0
+  flutter_colorpicker: ^1.0.3
+  animations: ^2.0.8
+  
+  # Utilities
+  uuid: ^4.2.1
+  intl: ^0.18.0
+  path: ^1.8.3
+  cross_file: ^0.3.3+7
+  
+  # Platform Support
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  mockito: ^5.4.3
+  build_runner: ^2.4.7
+  riverpod_generator: ^2.3.5
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/fonts/
+  
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
